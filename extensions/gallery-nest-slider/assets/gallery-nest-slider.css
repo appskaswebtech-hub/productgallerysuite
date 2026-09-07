@@ -583,8 +583,11 @@
  * The rail plus whichever control scrolls it.
  *
  * Laid out along the rail's own axis: a column beside the image (`--y`, thumbnails left or
- * right) and a row above or below it (`--x`). `[hidden]` is restated because the `display`
- * here would otherwise beat the UA rule and leave a dead control on screen.
+ * right) and a row above or below it (`--x`).
+ *
+ * This wrapper is never hidden, and there is deliberately no `[hidden]` rule for it: it
+ * contains the thumbnail rail, so hiding it takes every thumbnail with it. When there is
+ * nothing to scroll it is the *control* that goes — see the rule just below.
  */
 .gn-slider__thumb-nav {
   display: flex;
@@ -594,7 +597,13 @@
   min-height: 0;
 }
 
-.gn-slider__thumb-nav[hidden] {
+/**
+ * Restated because `.gn-slider__thumb-arrow` sets `display: grid`, which beats the UA
+ * `[hidden] { display: none }` rule and would leave a dead control on screen. The JS hides
+ * these when the rail has no overflow to scroll.
+ */
+.gn-slider__thumb-arrow[hidden],
+.gn-slider__thumb-scroller[hidden] {
   display: none;
 }
 
@@ -897,7 +906,10 @@
   grid-template-columns: minmax(0, 1fr);
 }
 
-.gn-slider--single .gn-slider__thumbs {
+/* The wrapper as well as the rail: hiding only the rail leaves an empty flex box sitting in
+   a grid row. That went unnoticed while the JS was hiding the wrapper itself. */
+.gn-slider--single .gn-slider__thumbs,
+.gn-slider--single .gn-slider__thumb-nav {
   display: none;
 }
 

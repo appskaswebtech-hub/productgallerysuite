@@ -1003,8 +1003,13 @@
 
         refreshThumbNav = () => {
           const max = railMax();
-          thumbNavEl.hidden = max <= 0;
-          if (max <= 0) return;
+          // The arrows, never `thumbNavEl`. The wrapper holds the rail itself, so hiding
+          // it takes every thumbnail with it — which is exactly what happened to any
+          // product whose thumbnails fitted without needing to scroll.
+          const idle = max <= 0;
+          if (thumbPrev) thumbPrev.hidden = idle;
+          if (thumbNext) thumbNext.hidden = idle;
+          if (idle) return;
 
           // A 1px tolerance: fractional layout means the scroll position rarely lands
           // exactly on the maximum, which would leave the end arrow permanently enabled.
@@ -1041,7 +1046,8 @@
 
         refreshThumbNav = () => {
           const max = railMax();
-          thumbNavEl.hidden = max <= 0;
+          // The bar, never `thumbNavEl` — see the arrows branch above.
+          thumbScroller.hidden = max <= 0;
           if (max > 0) rail.syncThumb();
         };
       }

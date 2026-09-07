@@ -58,7 +58,7 @@ function AppNav() {
   return (
     <s-app-nav>
       {/*
-        `rel="home"` makes the NestGallery app title itself open this route.
+        `rel="home"` makes the Nest Gallery app title itself open this route.
         App Bridge hides the link from the nav list, so Dashboard is reached
         through the app title rather than its own item. It has to be a plain
         anchor: Polaris types `s-link` with a closed prop set that has no `rel`.

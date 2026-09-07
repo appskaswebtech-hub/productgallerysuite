@@ -1,6 +1,6 @@
-# GalleryNest
+# Nest Gallery
 
-GalleryNest is a Shopify app for product image gallery sliders.
+Nest Gallery is a Shopify app for product image gallery sliders.
 
 ## Features
 

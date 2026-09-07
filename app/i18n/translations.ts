@@ -27,7 +27,7 @@ const en = {
 
   "products.pageTitle": "Products",
   "products.heroTagline":
-    "Choose the products that use the GalleryNest slider, and set how it looks and behaves.",
+    "Choose the products that use the Nest Gallery slider, and set how it looks and behaves.",
   "products.addProducts": "Add products",
   "products.manageProducts": "Manage products",
   "products.saveProducts": "Save products",
@@ -61,18 +61,18 @@ const en = {
   "products.toastDraftDiscarded": "Draft discarded",
   "products.notFoundHeading": "Product not found",
   "products.notFoundBody":
-    "This product is not in your GalleryNest list. It may have been removed here, deleted in Shopify, or fall outside the limit of your current plan.",
+    "This product is not in your Nest Gallery list. It may have been removed here, deleted in Shopify, or fall outside the limit of your current plan.",
   "products.backToProducts": "Back to products",
-  "products.confirmRemoveHeading": "Remove from GalleryNest?",
+  "products.confirmRemoveHeading": "Remove from Nest Gallery?",
   "products.confirmRemoveBody":
-    "{product} will no longer use the GalleryNest slider, and its custom options and variant image mapping will be lost. You can add it again later, but those settings will not come back.",
+    "{product} will no longer use the Nest Gallery slider, and its custom options and variant image mapping will be lost. You can add it again later, but those settings will not come back.",
   "products.confirmRemoveAllBody":
-    "All {count} products will stop using the GalleryNest slider, and their custom options and variant image mappings will be lost. This cannot be undone.",
+    "All {count} products will stop using the Nest Gallery slider, and their custom options and variant image mappings will be lost. This cannot be undone.",
   "products.confirmRemoveButton": "Remove",
 
-  "dashboard.pageTitle": "NestGallery",
+  "dashboard.pageTitle": "Nest Gallery",
   "dashboard.selectProducts": "Select products",
-  "dashboard.heroTitle": "GalleryNest",
+  "dashboard.heroTitle": "Nest Gallery",
   "dashboard.heroHeadline": "A refined image gallery for your storefront",
   "dashboard.heroTagline":
     "Curate thumbnails, zoom, and variant imagery product by product.",
@@ -178,16 +178,16 @@ const en = {
   "billing.rowAnalytics": "Gallery analytics",
   "dashboard.themeSetup": "Theme setup",
   "dashboard.themeSetupText":
-    "Add the GalleryNest product slider app block to the product template in the theme editor. The block checks these settings and only renders on selected products.",
+    "Add the Nest Gallery product slider app block to the product template in the theme editor. The block checks these settings and only renders on selected products.",
   "dashboard.toastProductsRemoved": "Products removed",
   "dashboard.toastSettingsSaved": "Slider settings saved",
   "dashboard.toastPlanLimit": "Your {plan} plan allows up to {limit} products.",
 
-  "billing.breadcrumb": "NestGallery",
+  "billing.breadcrumb": "Nest Gallery",
   "billing.pageTitle": "Billing",
   "billing.gateHeading": "Choose a plan to continue",
   "billing.gateBody":
-    "GalleryNest needs an active plan before you can set up your galleries. Pick a plan to unlock the app.",
+    "Nest Gallery needs an active plan before you can set up your galleries. Pick a plan to unlock the app.",
   "billing.gateAction": "See plans",
   "billing.gateBadge": "Get started",
   "billing.gatePopular": "Most popular",
@@ -196,7 +196,7 @@ const en = {
   "billing.gateFooter":
     "Cancel anytime from your Shopify admin · Billed in USD · Charged securely through Shopify",
   "billing.heroTagline":
-    "Pick the plan that fits how many products need the GalleryNest slider.",
+    "Pick the plan that fits how many products need the Nest Gallery slider.",
   "billing.choosePlan": "Choose a plan",
   "billing.currentPlanBadge": "Current plan",
   "billing.mostPopular": "Most popular",
@@ -222,7 +222,7 @@ const en = {
   "billing.toastStarterSelected": "Starter plan selected",
   "billing.toastInvalidPlan": "Select a valid plan",
 
-  "mapping.breadcrumb": "NestGallery",
+  "mapping.breadcrumb": "Nest Gallery",
   "mapping.heading": "Variant image mapping",
   "mapping.intro":
     "Pick a variant, then choose which product images should appear inside the zoom gallery for that variant.",
@@ -350,12 +350,12 @@ const en = {
   "mapping.toastSaved": "Image mapping saved",
   "mapping.toastUpgrade": "Upgrade your plan to map this product.",
 
-  "settings.breadcrumb": "NestGallery",
+  "settings.breadcrumb": "Nest Gallery",
   "settings.pageTitle": "Settings",
   "settings.heroTagline":
-    "App-wide options that apply to every product using the GalleryNest slider.",
+    "App-wide options that apply to every product using the Nest Gallery slider.",
   "settings.generalGroup": "General",
-  "settings.appEnabled": "Enable GalleryNest on the storefront",
+  "settings.appEnabled": "Enable Nest Gallery on the storefront",
   "settings.appEnabledHelp":
     "Turn this off to restore your theme's own gallery on every product without changing any other setting.",
   "settings.statusLive": "Live",
@@ -398,7 +398,7 @@ const en = {
     "How long the change between images takes. Ignored when the transition is None. Hover navigation shortens it to fit the hover speed.",
   "settings.replaceThemeGallery": "Replace the theme gallery",
   "settings.replaceThemeGalleryHelp":
-    "When off, GalleryNest renders alongside your theme's gallery instead of hiding it.",
+    "When off, Nest Gallery renders alongside your theme's gallery instead of hiding it.",
   "settings.performanceGroup": "Performance",
   "settings.lazyLoadImages": "Lazy-load thumbnails",
   "settings.lazyLoadImagesHelp":
@@ -420,10 +420,10 @@ const en = {
   "settings.sliderOptionsMoved":
     "Slider and zoom options now live on the Products page, where they can be set per product.",
 
-  "help.breadcrumb": "NestGallery",
+  "help.breadcrumb": "Nest Gallery",
   "help.pageTitle": "Help",
   "help.heroTagline":
-    "Set up GalleryNest, learn how it behaves, and fix the most common issues.",
+    "Set up Nest Gallery, learn how it behaves, and fix the most common issues.",
   "help.yourSetup": "Your setup",
   "help.setupShop": "Store",
   "help.setupPlan": "Plan",
@@ -431,7 +431,7 @@ const en = {
   "help.quickStart": "Quick start",
   "help.step1Title": "Add the app block to your theme",
   "help.step1Text":
-    "In the theme editor, open your product template and add the GalleryNest product slider app block. The block reads your settings and only renders on the products you select.",
+    "In the theme editor, open your product template and add the Nest Gallery product slider app block. The block reads your settings and only renders on the products you select.",
   "help.step2Title": "Select your products",
   "help.step2Text":
     "On the Dashboard, choose the products where the slider should appear. Products you do not select keep the normal theme gallery.",
@@ -442,7 +442,7 @@ const en = {
   "help.step4Text":
     "Thumbnail position, size and custom icons live on the Dashboard. App-wide options such as zoom, looping and the accent colour live on the Settings page.",
   "help.faq": "Frequently asked questions",
-  "help.faq1Q": "Will GalleryNest replace my theme's gallery?",
+  "help.faq1Q": "Will Nest Gallery replace my theme's gallery?",
   "help.faq1A":
     "Yes. By default it hides your theme's own product gallery and renders in its place. Switch off \"Replace the theme gallery\" in Settings and both galleries will be shown instead.",
   "help.faq2Q": "Why are the thumbnails missing on some products?",
@@ -459,14 +459,14 @@ const en = {
     "Only the first products up to your limit keep rendering the slider. Nothing is deleted, so upgrading restores the rest immediately.",
   "help.faq6Q": "What happens to my data if I uninstall?",
   "help.faq6A":
-    "All GalleryNest data for your store — selected products, variant image mapping and settings — is deleted when the app is uninstalled.",
+    "All Nest Gallery data for your store — selected products, variant image mapping and settings — is deleted when the app is uninstalled.",
   "help.troubleshooting": "The slider is not showing up",
   "help.troubleshoot1":
-    "Check that the GalleryNest product slider app block is added to the product template in the theme editor.",
+    "Check that the Nest Gallery product slider app block is added to the product template in the theme editor.",
   "help.troubleshoot2":
     "Check that the product is in the selected list on the Dashboard.",
   "help.troubleshoot3":
-    "Check that \"Enable GalleryNest on the storefront\" is on in Settings.",
+    "Check that \"Enable Nest Gallery on the storefront\" is on in Settings.",
   "help.troubleshoot4":
     "Check that you are on a product page — the block only renders on the product template.",
   "help.support": "Still stuck?",
@@ -509,7 +509,7 @@ const es: Record<TranslationKey, string> = {
 
   "products.pageTitle": "Productos",
   "products.heroTagline":
-    "Elige los productos que usan el carrusel de GalleryNest y define su aspecto y comportamiento.",
+    "Elige los productos que usan el carrusel de Nest Gallery y define su aspecto y comportamiento.",
   "products.addProducts": "Añadir productos",
   "products.manageProducts": "Gestionar productos",
   "products.saveProducts": "Guardar productos",
@@ -543,18 +543,18 @@ const es: Record<TranslationKey, string> = {
   "products.toastDraftDiscarded": "Borrador descartado",
   "products.notFoundHeading": "Producto no encontrado",
   "products.notFoundBody":
-    "Este producto no está en tu lista de GalleryNest. Puede que se haya quitado aquí, se haya eliminado en Shopify o quede fuera del límite de tu plan actual.",
+    "Este producto no está en tu lista de Nest Gallery. Puede que se haya quitado aquí, se haya eliminado en Shopify o quede fuera del límite de tu plan actual.",
   "products.backToProducts": "Volver a productos",
-  "products.confirmRemoveHeading": "¿Quitar de GalleryNest?",
+  "products.confirmRemoveHeading": "¿Quitar de Nest Gallery?",
   "products.confirmRemoveBody":
-    "{product} dejará de usar el carrusel de GalleryNest y se perderán sus opciones personalizadas y su asignación de imágenes por variante. Puedes volver a añadirlo más adelante, pero esos ajustes no se recuperarán.",
+    "{product} dejará de usar el carrusel de Nest Gallery y se perderán sus opciones personalizadas y su asignación de imágenes por variante. Puedes volver a añadirlo más adelante, pero esos ajustes no se recuperarán.",
   "products.confirmRemoveAllBody":
-    "Los {count} productos dejarán de usar el carrusel de GalleryNest y se perderán sus opciones personalizadas y sus asignaciones de imágenes por variante. Esta acción no se puede deshacer.",
+    "Los {count} productos dejarán de usar el carrusel de Nest Gallery y se perderán sus opciones personalizadas y sus asignaciones de imágenes por variante. Esta acción no se puede deshacer.",
   "products.confirmRemoveButton": "Quitar",
 
-  "dashboard.pageTitle": "NestGallery",
+  "dashboard.pageTitle": "Nest Gallery",
   "dashboard.selectProducts": "Seleccionar productos",
-  "dashboard.heroTitle": "GalleryNest",
+  "dashboard.heroTitle": "Nest Gallery",
   "dashboard.heroHeadline": "Una galería de imágenes refinada para tu tienda",
   "dashboard.heroTagline":
     "Personaliza miniaturas, zoom e imágenes por variante, producto a producto.",
@@ -661,16 +661,16 @@ const es: Record<TranslationKey, string> = {
   "billing.rowAnalytics": "Analíticas de la galería",
   "dashboard.themeSetup": "Configuración del tema",
   "dashboard.themeSetupText":
-    "Añade el bloque de la app GalleryNest a la plantilla de producto en el editor de temas. El bloque verifica estos ajustes y solo se muestra en los productos seleccionados.",
+    "Añade el bloque de la app Nest Gallery a la plantilla de producto en el editor de temas. El bloque verifica estos ajustes y solo se muestra en los productos seleccionados.",
   "dashboard.toastProductsRemoved": "Productos eliminados",
   "dashboard.toastSettingsSaved": "Ajustes del carrusel guardados",
   "dashboard.toastPlanLimit": "Tu plan {plan} permite hasta {limit} productos.",
 
-  "billing.breadcrumb": "NestGallery",
+  "billing.breadcrumb": "Nest Gallery",
   "billing.pageTitle": "Facturación",
   "billing.gateHeading": "Elige un plan para continuar",
   "billing.gateBody":
-    "GalleryNest necesita un plan activo antes de que puedas configurar tus galerías. Elige un plan para desbloquear la app.",
+    "Nest Gallery necesita un plan activo antes de que puedas configurar tus galerías. Elige un plan para desbloquear la app.",
   "billing.gateAction": "Ver planes",
   "billing.gateBadge": "Empezar",
   "billing.gatePopular": "Más popular",
@@ -679,7 +679,7 @@ const es: Record<TranslationKey, string> = {
   "billing.gateFooter":
     "Cancela cuando quieras desde tu panel de Shopify · Facturado en USD · Cobro seguro a través de Shopify",
   "billing.heroTagline":
-    "Elige el plan que se ajuste a cuántos productos necesitan el carrusel de GalleryNest.",
+    "Elige el plan que se ajuste a cuántos productos necesitan el carrusel de Nest Gallery.",
   "billing.choosePlan": "Elige un plan",
   "billing.currentPlanBadge": "Plan actual",
   "billing.mostPopular": "Más popular",
@@ -706,7 +706,7 @@ const es: Record<TranslationKey, string> = {
   "billing.toastStarterSelected": "Plan Starter seleccionado",
   "billing.toastInvalidPlan": "Selecciona un plan válido",
 
-  "mapping.breadcrumb": "NestGallery",
+  "mapping.breadcrumb": "Nest Gallery",
   "mapping.heading": "Asignación de imágenes por variante",
   "mapping.intro":
     "Elige una variante y luego selecciona qué imágenes del producto deben aparecer en la galería de zoom para esa variante.",
@@ -836,12 +836,12 @@ const es: Record<TranslationKey, string> = {
   "mapping.toastSaved": "Asignación de imágenes guardada",
   "mapping.toastUpgrade": "Mejora tu plan para asignar este producto.",
 
-  "settings.breadcrumb": "NestGallery",
+  "settings.breadcrumb": "Nest Gallery",
   "settings.pageTitle": "Ajustes",
   "settings.heroTagline":
-    "Opciones globales que se aplican a todos los productos que usan el carrusel de GalleryNest.",
+    "Opciones globales que se aplican a todos los productos que usan el carrusel de Nest Gallery.",
   "settings.generalGroup": "General",
-  "settings.appEnabled": "Activar GalleryNest en la tienda",
+  "settings.appEnabled": "Activar Nest Gallery en la tienda",
   "settings.appEnabledHelp":
     "Desactívalo para restaurar la galería propia de tu tema en todos los productos sin cambiar ningún otro ajuste.",
   "settings.statusLive": "Activo",
@@ -884,7 +884,7 @@ const es: Record<TranslationKey, string> = {
     "Cuánto dura el cambio entre imágenes. Se ignora cuando la transición es Ninguna. La navegación al pasar el cursor la acorta para ajustarse a su velocidad.",
   "settings.replaceThemeGallery": "Reemplazar la galería del tema",
   "settings.replaceThemeGalleryHelp":
-    "Si está desactivado, GalleryNest se muestra junto a la galería de tu tema en lugar de ocultarla.",
+    "Si está desactivado, Nest Gallery se muestra junto a la galería de tu tema en lugar de ocultarla.",
   "settings.performanceGroup": "Rendimiento",
   "settings.lazyLoadImages": "Carga diferida de miniaturas",
   "settings.lazyLoadImagesHelp":
@@ -906,10 +906,10 @@ const es: Record<TranslationKey, string> = {
   "settings.sliderOptionsMoved":
     "Las opciones de carrusel y zoom ahora están en la página Productos, donde se pueden definir por producto.",
 
-  "help.breadcrumb": "NestGallery",
+  "help.breadcrumb": "Nest Gallery",
   "help.pageTitle": "Ayuda",
   "help.heroTagline":
-    "Configura GalleryNest, entiende cómo funciona y resuelve los problemas más comunes.",
+    "Configura Nest Gallery, entiende cómo funciona y resuelve los problemas más comunes.",
   "help.yourSetup": "Tu configuración",
   "help.setupShop": "Tienda",
   "help.setupPlan": "Plan",
@@ -917,7 +917,7 @@ const es: Record<TranslationKey, string> = {
   "help.quickStart": "Inicio rápido",
   "help.step1Title": "Añade el bloque de la app a tu tema",
   "help.step1Text":
-    "En el editor de temas, abre tu plantilla de producto y añade el bloque de la app del carrusel de GalleryNest. El bloque lee tus ajustes y solo se muestra en los productos que selecciones.",
+    "En el editor de temas, abre tu plantilla de producto y añade el bloque de la app del carrusel de Nest Gallery. El bloque lee tus ajustes y solo se muestra en los productos que selecciones.",
   "help.step2Title": "Selecciona tus productos",
   "help.step2Text":
     "En el Panel, elige los productos donde debe aparecer el carrusel. Los productos que no selecciones mantendrán la galería normal del tema.",
@@ -928,7 +928,7 @@ const es: Record<TranslationKey, string> = {
   "help.step4Text":
     "La posición y el tamaño de las miniaturas y los iconos personalizados están en el Panel. Las opciones globales como el zoom, el bucle y el color de acento están en la página de Ajustes.",
   "help.faq": "Preguntas frecuentes",
-  "help.faq1Q": "¿GalleryNest reemplazará la galería de mi tema?",
+  "help.faq1Q": "¿Nest Gallery reemplazará la galería de mi tema?",
   "help.faq1A":
     "Sí. De forma predeterminada oculta la galería de producto de tu tema y se muestra en su lugar. Desactiva «Reemplazar la galería del tema» en Ajustes y se mostrarán ambas galerías.",
   "help.faq2Q": "¿Por qué faltan las miniaturas en algunos productos?",
@@ -945,14 +945,14 @@ const es: Record<TranslationKey, string> = {
     "Solo los primeros productos hasta tu límite siguen mostrando el carrusel. No se elimina nada, así que al mejorar el plan se restaura el resto de inmediato.",
   "help.faq6Q": "¿Qué pasa con mis datos si desinstalo la app?",
   "help.faq6A":
-    "Todos los datos de GalleryNest de tu tienda —productos seleccionados, asignación de imágenes por variante y ajustes— se eliminan al desinstalar la app.",
+    "Todos los datos de Nest Gallery de tu tienda —productos seleccionados, asignación de imágenes por variante y ajustes— se eliminan al desinstalar la app.",
   "help.troubleshooting": "El carrusel no aparece",
   "help.troubleshoot1":
-    "Comprueba que el bloque de la app del carrusel de GalleryNest esté añadido a la plantilla de producto en el editor de temas.",
+    "Comprueba que el bloque de la app del carrusel de Nest Gallery esté añadido a la plantilla de producto en el editor de temas.",
   "help.troubleshoot2":
     "Comprueba que el producto esté en la lista de seleccionados del Panel.",
   "help.troubleshoot3":
-    "Comprueba que «Activar GalleryNest en la tienda» esté activado en Ajustes.",
+    "Comprueba que «Activar Nest Gallery en la tienda» esté activado en Ajustes.",
   "help.troubleshoot4":
     "Comprueba que estás en una página de producto: el bloque solo se muestra en la plantilla de producto.",
   "help.support": "¿Sigues con problemas?",
@@ -993,7 +993,7 @@ const it: Record<TranslationKey, string> = {
 
   "products.pageTitle": "Prodotti",
   "products.heroTagline":
-    "Scegli i prodotti che usano lo slider GalleryNest e definisci il suo aspetto e comportamento.",
+    "Scegli i prodotti che usano lo slider Nest Gallery e definisci il suo aspetto e comportamento.",
   "products.addProducts": "Aggiungi prodotti",
   "products.manageProducts": "Gestisci prodotti",
   "products.saveProducts": "Salva prodotti",
@@ -1027,18 +1027,18 @@ const it: Record<TranslationKey, string> = {
   "products.toastDraftDiscarded": "Bozza eliminata",
   "products.notFoundHeading": "Prodotto non trovato",
   "products.notFoundBody":
-    "Questo prodotto non è nel tuo elenco GalleryNest. Potrebbe essere stato rimosso qui, eliminato in Shopify o essere fuori dal limite del tuo piano attuale.",
+    "Questo prodotto non è nel tuo elenco Nest Gallery. Potrebbe essere stato rimosso qui, eliminato in Shopify o essere fuori dal limite del tuo piano attuale.",
   "products.backToProducts": "Torna ai prodotti",
-  "products.confirmRemoveHeading": "Rimuovere da GalleryNest?",
+  "products.confirmRemoveHeading": "Rimuovere da Nest Gallery?",
   "products.confirmRemoveBody":
-    "{product} non userà più lo slider GalleryNest e le sue opzioni personalizzate e la mappatura delle immagini per variante andranno perse. Potrai aggiungerlo di nuovo in seguito, ma quelle impostazioni non torneranno.",
+    "{product} non userà più lo slider Nest Gallery e le sue opzioni personalizzate e la mappatura delle immagini per variante andranno perse. Potrai aggiungerlo di nuovo in seguito, ma quelle impostazioni non torneranno.",
   "products.confirmRemoveAllBody":
-    "Tutti i {count} prodotti smetteranno di usare lo slider GalleryNest e le loro opzioni personalizzate e mappature delle immagini per variante andranno perse. L'operazione non può essere annullata.",
+    "Tutti i {count} prodotti smetteranno di usare lo slider Nest Gallery e le loro opzioni personalizzate e mappature delle immagini per variante andranno perse. L'operazione non può essere annullata.",
   "products.confirmRemoveButton": "Rimuovi",
 
-  "dashboard.pageTitle": "NestGallery",
+  "dashboard.pageTitle": "Nest Gallery",
   "dashboard.selectProducts": "Seleziona prodotti",
-  "dashboard.heroTitle": "GalleryNest",
+  "dashboard.heroTitle": "Nest Gallery",
   "dashboard.heroHeadline": "Una galleria immagini raffinata per il tuo negozio",
   "dashboard.heroTagline":
     "Personalizza miniature, zoom e immagini per variante, prodotto per prodotto.",
@@ -1145,16 +1145,16 @@ const it: Record<TranslationKey, string> = {
   "billing.rowAnalytics": "Analisi della galleria",
   "dashboard.themeSetup": "Configurazione tema",
   "dashboard.themeSetupText":
-    "Aggiungi il blocco app GalleryNest al template prodotto nell'editor del tema. Il blocco verifica queste impostazioni e viene mostrato solo sui prodotti selezionati.",
+    "Aggiungi il blocco app Nest Gallery al template prodotto nell'editor del tema. Il blocco verifica queste impostazioni e viene mostrato solo sui prodotti selezionati.",
   "dashboard.toastProductsRemoved": "Prodotti rimossi",
   "dashboard.toastSettingsSaved": "Impostazioni slider salvate",
   "dashboard.toastPlanLimit": "Il tuo piano {plan} consente fino a {limit} prodotti.",
 
-  "billing.breadcrumb": "NestGallery",
+  "billing.breadcrumb": "Nest Gallery",
   "billing.pageTitle": "Fatturazione",
   "billing.gateHeading": "Scegli un piano per continuare",
   "billing.gateBody":
-    "GalleryNest ha bisogno di un piano attivo prima che tu possa configurare le tue gallerie. Scegli un piano per sbloccare l'app.",
+    "Nest Gallery ha bisogno di un piano attivo prima che tu possa configurare le tue gallerie. Scegli un piano per sbloccare l'app.",
   "billing.gateAction": "Vedi i piani",
   "billing.gateBadge": "Inizia",
   "billing.gatePopular": "Più popolare",
@@ -1163,7 +1163,7 @@ const it: Record<TranslationKey, string> = {
   "billing.gateFooter":
     "Annulla quando vuoi dal tuo admin Shopify · Fatturato in USD · Pagamento sicuro tramite Shopify",
   "billing.heroTagline":
-    "Scegli il piano adatto al numero di prodotti che necessitano dello slider GalleryNest.",
+    "Scegli il piano adatto al numero di prodotti che necessitano dello slider Nest Gallery.",
   "billing.choosePlan": "Scegli un piano",
   "billing.currentPlanBadge": "Piano attuale",
   "billing.mostPopular": "Più popolare",
@@ -1190,7 +1190,7 @@ const it: Record<TranslationKey, string> = {
   "billing.toastStarterSelected": "Piano Starter selezionato",
   "billing.toastInvalidPlan": "Seleziona un piano valido",
 
-  "mapping.breadcrumb": "NestGallery",
+  "mapping.breadcrumb": "Nest Gallery",
   "mapping.heading": "Mappatura immagini per variante",
   "mapping.intro":
     "Scegli una variante, poi seleziona quali immagini del prodotto devono apparire nella galleria zoom per quella variante.",
@@ -1321,12 +1321,12 @@ const it: Record<TranslationKey, string> = {
   "mapping.toastSaved": "Mappatura immagini salvata",
   "mapping.toastUpgrade": "Aggiorna il tuo piano per mappare questo prodotto.",
 
-  "settings.breadcrumb": "NestGallery",
+  "settings.breadcrumb": "Nest Gallery",
   "settings.pageTitle": "Impostazioni",
   "settings.heroTagline":
-    "Opzioni globali valide per tutti i prodotti che usano lo slider GalleryNest.",
+    "Opzioni globali valide per tutti i prodotti che usano lo slider Nest Gallery.",
   "settings.generalGroup": "Generale",
-  "settings.appEnabled": "Attiva GalleryNest sul negozio",
+  "settings.appEnabled": "Attiva Nest Gallery sul negozio",
   "settings.appEnabledHelp":
     "Disattiva questa opzione per ripristinare la galleria del tuo tema su tutti i prodotti senza modificare nessun'altra impostazione.",
   "settings.statusLive": "Attivo",
@@ -1369,7 +1369,7 @@ const it: Record<TranslationKey, string> = {
     "Quanto dura il cambio tra le immagini. Ignorato quando la transizione è Nessuna. La navigazione al passaggio del mouse la accorcia per adattarla alla propria velocità.",
   "settings.replaceThemeGallery": "Sostituisci la galleria del tema",
   "settings.replaceThemeGalleryHelp":
-    "Se disattivata, GalleryNest viene mostrato accanto alla galleria del tuo tema invece di nasconderla.",
+    "Se disattivata, Nest Gallery viene mostrato accanto alla galleria del tuo tema invece di nasconderla.",
   "settings.performanceGroup": "Prestazioni",
   "settings.lazyLoadImages": "Caricamento differito delle miniature",
   "settings.lazyLoadImagesHelp":
@@ -1391,10 +1391,10 @@ const it: Record<TranslationKey, string> = {
   "settings.sliderOptionsMoved":
     "Le opzioni di slider e zoom si trovano ora nella pagina Prodotti, dove possono essere impostate per singolo prodotto.",
 
-  "help.breadcrumb": "NestGallery",
+  "help.breadcrumb": "Nest Gallery",
   "help.pageTitle": "Aiuto",
   "help.heroTagline":
-    "Configura GalleryNest, scopri come si comporta e risolvi i problemi più comuni.",
+    "Configura Nest Gallery, scopri come si comporta e risolvi i problemi più comuni.",
   "help.yourSetup": "La tua configurazione",
   "help.setupShop": "Negozio",
   "help.setupPlan": "Piano",
@@ -1402,7 +1402,7 @@ const it: Record<TranslationKey, string> = {
   "help.quickStart": "Guida rapida",
   "help.step1Title": "Aggiungi il blocco app al tuo tema",
   "help.step1Text":
-    "Nell'editor del tema, apri il template prodotto e aggiungi il blocco app dello slider GalleryNest. Il blocco legge le tue impostazioni e viene mostrato solo sui prodotti selezionati.",
+    "Nell'editor del tema, apri il template prodotto e aggiungi il blocco app dello slider Nest Gallery. Il blocco legge le tue impostazioni e viene mostrato solo sui prodotti selezionati.",
   "help.step2Title": "Seleziona i tuoi prodotti",
   "help.step2Text":
     "Nel Pannello, scegli i prodotti su cui deve apparire lo slider. I prodotti non selezionati manterranno la galleria standard del tema.",
@@ -1413,7 +1413,7 @@ const it: Record<TranslationKey, string> = {
   "help.step4Text":
     "Posizione e dimensione delle miniature e icone personalizzate si trovano nel Pannello. Le opzioni globali come zoom, scorrimento continuo e colore d'accento si trovano nella pagina Impostazioni.",
   "help.faq": "Domande frequenti",
-  "help.faq1Q": "GalleryNest sostituirà la galleria del mio tema?",
+  "help.faq1Q": "Nest Gallery sostituirà la galleria del mio tema?",
   "help.faq1A":
     "Sì. Per impostazione predefinita nasconde la galleria prodotto del tuo tema e viene mostrato al suo posto. Disattiva «Sostituisci la galleria del tema» nelle Impostazioni e verranno mostrate entrambe le gallerie.",
   "help.faq2Q": "Perché su alcuni prodotti mancano le miniature?",
@@ -1430,14 +1430,14 @@ const it: Record<TranslationKey, string> = {
     "Solo i primi prodotti fino al tuo limite continuano a mostrare lo slider. Nulla viene eliminato, quindi passando a un piano superiore gli altri vengono ripristinati subito.",
   "help.faq6Q": "Cosa succede ai miei dati se disinstallo l'app?",
   "help.faq6A":
-    "Tutti i dati GalleryNest del tuo negozio — prodotti selezionati, mappatura immagini per variante e impostazioni — vengono eliminati alla disinstallazione dell'app.",
+    "Tutti i dati Nest Gallery del tuo negozio — prodotti selezionati, mappatura immagini per variante e impostazioni — vengono eliminati alla disinstallazione dell'app.",
   "help.troubleshooting": "Lo slider non compare",
   "help.troubleshoot1":
-    "Verifica che il blocco app dello slider GalleryNest sia aggiunto al template prodotto nell'editor del tema.",
+    "Verifica che il blocco app dello slider Nest Gallery sia aggiunto al template prodotto nell'editor del tema.",
   "help.troubleshoot2":
     "Verifica che il prodotto sia nell'elenco dei selezionati nel Pannello.",
   "help.troubleshoot3":
-    "Verifica che «Attiva GalleryNest sul negozio» sia attivo nelle Impostazioni.",
+    "Verifica che «Attiva Nest Gallery sul negozio» sia attivo nelle Impostazioni.",
   "help.troubleshoot4":
     "Verifica di essere su una pagina prodotto: il blocco viene mostrato solo nel template prodotto.",
   "help.support": "Hai ancora problemi?",
@@ -1478,7 +1478,7 @@ const de: Record<TranslationKey, string> = {
 
   "products.pageTitle": "Produkte",
   "products.heroTagline":
-    "Wähle die Produkte mit dem GalleryNest-Slider und lege fest, wie er aussieht und sich verhält.",
+    "Wähle die Produkte mit dem Nest Gallery-Slider und lege fest, wie er aussieht und sich verhält.",
   "products.addProducts": "Produkte hinzufügen",
   "products.manageProducts": "Produkte verwalten",
   "products.saveProducts": "Produkte speichern",
@@ -1512,18 +1512,18 @@ const de: Record<TranslationKey, string> = {
   "products.toastDraftDiscarded": "Entwurf verworfen",
   "products.notFoundHeading": "Produkt nicht gefunden",
   "products.notFoundBody":
-    "Dieses Produkt ist nicht in deiner GalleryNest-Liste. Möglicherweise wurde es hier entfernt, in Shopify gelöscht oder liegt außerhalb des Limits deines aktuellen Tarifs.",
+    "Dieses Produkt ist nicht in deiner Nest Gallery-Liste. Möglicherweise wurde es hier entfernt, in Shopify gelöscht oder liegt außerhalb des Limits deines aktuellen Tarifs.",
   "products.backToProducts": "Zurück zu den Produkten",
-  "products.confirmRemoveHeading": "Aus GalleryNest entfernen?",
+  "products.confirmRemoveHeading": "Aus Nest Gallery entfernen?",
   "products.confirmRemoveBody":
-    "{product} verwendet dann nicht mehr den GalleryNest-Slider, und die eigenen Optionen sowie die Variantenzuordnung der Bilder gehen verloren. Du kannst es später wieder hinzufügen, diese Einstellungen kommen aber nicht zurück.",
+    "{product} verwendet dann nicht mehr den Nest Gallery-Slider, und die eigenen Optionen sowie die Variantenzuordnung der Bilder gehen verloren. Du kannst es später wieder hinzufügen, diese Einstellungen kommen aber nicht zurück.",
   "products.confirmRemoveAllBody":
-    "Alle {count} Produkte verwenden dann nicht mehr den GalleryNest-Slider, und ihre eigenen Optionen sowie Variantenzuordnungen der Bilder gehen verloren. Das lässt sich nicht rückgängig machen.",
+    "Alle {count} Produkte verwenden dann nicht mehr den Nest Gallery-Slider, und ihre eigenen Optionen sowie Variantenzuordnungen der Bilder gehen verloren. Das lässt sich nicht rückgängig machen.",
   "products.confirmRemoveButton": "Entfernen",
 
-  "dashboard.pageTitle": "NestGallery",
+  "dashboard.pageTitle": "Nest Gallery",
   "dashboard.selectProducts": "Produkte auswählen",
-  "dashboard.heroTitle": "GalleryNest",
+  "dashboard.heroTitle": "Nest Gallery",
   "dashboard.heroHeadline": "Eine elegante Bildergalerie für deinen Shop",
   "dashboard.heroTagline":
     "Miniaturansichten, Zoom und Variantenbilder Produkt für Produkt anpassen.",
@@ -1630,16 +1630,16 @@ const de: Record<TranslationKey, string> = {
   "billing.rowAnalytics": "Galerie-Analysen",
   "dashboard.themeSetup": "Theme-Einrichtung",
   "dashboard.themeSetupText":
-    "Füge den GalleryNest-App-Block im Theme-Editor zur Produktvorlage hinzu. Der Block prüft diese Einstellungen und wird nur bei ausgewählten Produkten angezeigt.",
+    "Füge den Nest Gallery-App-Block im Theme-Editor zur Produktvorlage hinzu. Der Block prüft diese Einstellungen und wird nur bei ausgewählten Produkten angezeigt.",
   "dashboard.toastProductsRemoved": "Produkte entfernt",
   "dashboard.toastSettingsSaved": "Slider-Einstellungen gespeichert",
   "dashboard.toastPlanLimit": "Dein {plan}-Plan erlaubt bis zu {limit} Produkte.",
 
-  "billing.breadcrumb": "NestGallery",
+  "billing.breadcrumb": "Nest Gallery",
   "billing.pageTitle": "Abrechnung",
   "billing.gateHeading": "Wähle einen Tarif, um fortzufahren",
   "billing.gateBody":
-    "GalleryNest benötigt einen aktiven Tarif, bevor du deine Galerien einrichten kannst. Wähle einen Tarif, um die App freizuschalten.",
+    "Nest Gallery benötigt einen aktiven Tarif, bevor du deine Galerien einrichten kannst. Wähle einen Tarif, um die App freizuschalten.",
   "billing.gateAction": "Tarife ansehen",
   "billing.gateBadge": "Loslegen",
   "billing.gatePopular": "Am beliebtesten",
@@ -1648,7 +1648,7 @@ const de: Record<TranslationKey, string> = {
   "billing.gateFooter":
     "Jederzeit im Shopify-Admin kündbar · Abrechnung in USD · Sichere Zahlung über Shopify",
   "billing.heroTagline":
-    "Wähle den Plan, der zur Anzahl der Produkte mit GalleryNest-Slider passt.",
+    "Wähle den Plan, der zur Anzahl der Produkte mit Nest Gallery-Slider passt.",
   "billing.choosePlan": "Plan auswählen",
   "billing.currentPlanBadge": "Aktueller Plan",
   "billing.mostPopular": "Am beliebtesten",
@@ -1675,7 +1675,7 @@ const de: Record<TranslationKey, string> = {
   "billing.toastStarterSelected": "Starter-Plan ausgewählt",
   "billing.toastInvalidPlan": "Wähle einen gültigen Plan",
 
-  "mapping.breadcrumb": "NestGallery",
+  "mapping.breadcrumb": "Nest Gallery",
   "mapping.heading": "Bildzuordnung nach Variante",
   "mapping.intro":
     "Wähle eine Variante aus und lege dann fest, welche Produktbilder in der Zoom-Galerie für diese Variante erscheinen sollen.",
@@ -1806,12 +1806,12 @@ const de: Record<TranslationKey, string> = {
   "mapping.toastSaved": "Bildzuordnung gespeichert",
   "mapping.toastUpgrade": "Aktualisiere deinen Plan, um dieses Produkt zuzuordnen.",
 
-  "settings.breadcrumb": "NestGallery",
+  "settings.breadcrumb": "Nest Gallery",
   "settings.pageTitle": "Einstellungen",
   "settings.heroTagline":
-    "App-weite Optionen, die für alle Produkte mit dem GalleryNest-Slider gelten.",
+    "App-weite Optionen, die für alle Produkte mit dem Nest Gallery-Slider gelten.",
   "settings.generalGroup": "Allgemein",
-  "settings.appEnabled": "GalleryNest im Shop aktivieren",
+  "settings.appEnabled": "Nest Gallery im Shop aktivieren",
   "settings.appEnabledHelp":
     "Deaktiviere dies, um bei allen Produkten die Galerie deines Themes wiederherzustellen, ohne andere Einstellungen zu ändern.",
   "settings.statusLive": "Aktiv",
@@ -1854,7 +1854,7 @@ const de: Record<TranslationKey, string> = {
     "Wie lange der Bildwechsel dauert. Wird ignoriert, wenn der Übergang Keiner ist. Die Navigation beim Überfahren verkürzt ihn passend zur Hover-Geschwindigkeit.",
   "settings.replaceThemeGallery": "Theme-Galerie ersetzen",
   "settings.replaceThemeGalleryHelp":
-    "Wenn deaktiviert, wird GalleryNest neben der Galerie deines Themes angezeigt, statt sie auszublenden.",
+    "Wenn deaktiviert, wird Nest Gallery neben der Galerie deines Themes angezeigt, statt sie auszublenden.",
   "settings.performanceGroup": "Performance",
   "settings.lazyLoadImages": "Miniaturansichten verzögert laden",
   "settings.lazyLoadImagesHelp":
@@ -1876,10 +1876,10 @@ const de: Record<TranslationKey, string> = {
   "settings.sliderOptionsMoved":
     "Slider- und Zoom-Optionen findest du jetzt auf der Produktseite, wo sie pro Produkt festgelegt werden können.",
 
-  "help.breadcrumb": "NestGallery",
+  "help.breadcrumb": "Nest Gallery",
   "help.pageTitle": "Hilfe",
   "help.heroTagline":
-    "GalleryNest einrichten, das Verhalten verstehen und die häufigsten Probleme lösen.",
+    "Nest Gallery einrichten, das Verhalten verstehen und die häufigsten Probleme lösen.",
   "help.yourSetup": "Deine Einrichtung",
   "help.setupShop": "Shop",
   "help.setupPlan": "Plan",
@@ -1887,7 +1887,7 @@ const de: Record<TranslationKey, string> = {
   "help.quickStart": "Schnellstart",
   "help.step1Title": "App-Block zu deinem Theme hinzufügen",
   "help.step1Text":
-    "Öffne im Theme-Editor deine Produktvorlage und füge den App-Block „GalleryNest Produkt-Slider“ hinzu. Der Block liest deine Einstellungen und wird nur bei den ausgewählten Produkten angezeigt.",
+    "Öffne im Theme-Editor deine Produktvorlage und füge den App-Block „Nest Gallery Produkt-Slider“ hinzu. Der Block liest deine Einstellungen und wird nur bei den ausgewählten Produkten angezeigt.",
   "help.step2Title": "Produkte auswählen",
   "help.step2Text":
     "Wähle im Dashboard die Produkte aus, auf denen der Slider erscheinen soll. Nicht ausgewählte Produkte behalten die normale Theme-Galerie.",
@@ -1898,9 +1898,9 @@ const de: Record<TranslationKey, string> = {
   "help.step4Text":
     "Position und Größe der Miniaturansichten sowie eigene Symbole findest du im Dashboard. App-weite Optionen wie Zoom, Endlosdurchlauf und Akzentfarbe findest du auf der Seite Einstellungen.",
   "help.faq": "Häufige Fragen",
-  "help.faq1Q": "Ersetzt GalleryNest die Galerie meines Themes?",
+  "help.faq1Q": "Ersetzt Nest Gallery die Galerie meines Themes?",
   "help.faq1A":
-    "Ja. Standardmäßig wird die Produktgalerie deines Themes ausgeblendet und GalleryNest an ihrer Stelle angezeigt. Deaktiviere „Theme-Galerie ersetzen“ in den Einstellungen, dann werden beide Galerien angezeigt.",
+    "Ja. Standardmäßig wird die Produktgalerie deines Themes ausgeblendet und Nest Gallery an ihrer Stelle angezeigt. Deaktiviere „Theme-Galerie ersetzen“ in den Einstellungen, dann werden beide Galerien angezeigt.",
   "help.faq2Q": "Warum fehlen bei manchen Produkten die Miniaturansichten?",
   "help.faq2A":
     "Miniaturansichten werden bei Produkten mit nur einer Standardvariante automatisch ausgeblendet – und immer dann, wenn „Miniaturansichten ausblenden“ im Dashboard aktiviert ist.",
@@ -1915,14 +1915,14 @@ const de: Record<TranslationKey, string> = {
     "Nur die ersten Produkte bis zu deinem Limit zeigen den Slider weiterhin an. Es wird nichts gelöscht – nach einem Upgrade sind die übrigen sofort wieder da.",
   "help.faq6Q": "Was passiert mit meinen Daten, wenn ich die App deinstalliere?",
   "help.faq6A":
-    "Alle GalleryNest-Daten deines Shops – ausgewählte Produkte, Variantenbild-Zuordnung und Einstellungen – werden bei der Deinstallation gelöscht.",
+    "Alle Nest Gallery-Daten deines Shops – ausgewählte Produkte, Variantenbild-Zuordnung und Einstellungen – werden bei der Deinstallation gelöscht.",
   "help.troubleshooting": "Der Slider wird nicht angezeigt",
   "help.troubleshoot1":
-    "Prüfe, ob der App-Block „GalleryNest Produkt-Slider“ im Theme-Editor zur Produktvorlage hinzugefügt wurde.",
+    "Prüfe, ob der App-Block „Nest Gallery Produkt-Slider“ im Theme-Editor zur Produktvorlage hinzugefügt wurde.",
   "help.troubleshoot2":
     "Prüfe, ob das Produkt im Dashboard in der Auswahlliste steht.",
   "help.troubleshoot3":
-    "Prüfe, ob „GalleryNest im Shop aktivieren“ in den Einstellungen aktiv ist.",
+    "Prüfe, ob „Nest Gallery im Shop aktivieren“ in den Einstellungen aktiv ist.",
   "help.troubleshoot4":
     "Prüfe, ob du auf einer Produktseite bist – der Block wird nur in der Produktvorlage angezeigt.",
   "help.support": "Immer noch ein Problem?",
@@ -1963,7 +1963,7 @@ const fr: Record<TranslationKey, string> = {
 
   "products.pageTitle": "Produits",
   "products.heroTagline":
-    "Choisissez les produits qui utilisent le carrousel GalleryNest et définissez son apparence et son comportement.",
+    "Choisissez les produits qui utilisent le carrousel Nest Gallery et définissez son apparence et son comportement.",
   "products.addProducts": "Ajouter des produits",
   "products.manageProducts": "Gérer les produits",
   "products.saveProducts": "Enregistrer les produits",
@@ -1997,18 +1997,18 @@ const fr: Record<TranslationKey, string> = {
   "products.toastDraftDiscarded": "Brouillon supprimé",
   "products.notFoundHeading": "Produit introuvable",
   "products.notFoundBody":
-    "Ce produit ne figure pas dans votre liste GalleryNest. Il a peut-être été retiré ici, supprimé dans Shopify, ou il dépasse la limite de votre forfait actuel.",
+    "Ce produit ne figure pas dans votre liste Nest Gallery. Il a peut-être été retiré ici, supprimé dans Shopify, ou il dépasse la limite de votre forfait actuel.",
   "products.backToProducts": "Retour aux produits",
-  "products.confirmRemoveHeading": "Retirer de GalleryNest ?",
+  "products.confirmRemoveHeading": "Retirer de Nest Gallery ?",
   "products.confirmRemoveBody":
-    "{product} n'utilisera plus le carrousel GalleryNest, et ses options personnalisées ainsi que son association d'images par variante seront perdues. Vous pourrez l'ajouter à nouveau plus tard, mais ces réglages ne reviendront pas.",
+    "{product} n'utilisera plus le carrousel Nest Gallery, et ses options personnalisées ainsi que son association d'images par variante seront perdues. Vous pourrez l'ajouter à nouveau plus tard, mais ces réglages ne reviendront pas.",
   "products.confirmRemoveAllBody":
-    "Les {count} produits cesseront d'utiliser le carrousel GalleryNest, et leurs options personnalisées ainsi que leurs associations d'images par variante seront perdues. Cette action est irréversible.",
+    "Les {count} produits cesseront d'utiliser le carrousel Nest Gallery, et leurs options personnalisées ainsi que leurs associations d'images par variante seront perdues. Cette action est irréversible.",
   "products.confirmRemoveButton": "Retirer",
 
-  "dashboard.pageTitle": "NestGallery",
+  "dashboard.pageTitle": "Nest Gallery",
   "dashboard.selectProducts": "Sélectionner des produits",
-  "dashboard.heroTitle": "GalleryNest",
+  "dashboard.heroTitle": "Nest Gallery",
   "dashboard.heroHeadline": "Une galerie d'images raffinée pour votre boutique",
   "dashboard.heroTagline":
     "Personnalisez les vignettes, le zoom et les images par variante, produit par produit.",
@@ -2115,17 +2115,17 @@ const fr: Record<TranslationKey, string> = {
   "billing.rowAnalytics": "Statistiques de la galerie",
   "dashboard.themeSetup": "Configuration du thème",
   "dashboard.themeSetupText":
-    "Ajoutez le bloc d'application GalleryNest au modèle de produit dans l'éditeur de thème. Le bloc vérifie ces paramètres et ne s'affiche que sur les produits sélectionnés.",
+    "Ajoutez le bloc d'application Nest Gallery au modèle de produit dans l'éditeur de thème. Le bloc vérifie ces paramètres et ne s'affiche que sur les produits sélectionnés.",
   "dashboard.toastProductsRemoved": "Produits supprimés",
   "dashboard.toastSettingsSaved": "Paramètres du carrousel enregistrés",
   "dashboard.toastPlanLimit":
     "Votre forfait {plan} autorise jusqu'à {limit} produits.",
 
-  "billing.breadcrumb": "NestGallery",
+  "billing.breadcrumb": "Nest Gallery",
   "billing.pageTitle": "Facturation",
   "billing.gateHeading": "Choisissez une formule pour continuer",
   "billing.gateBody":
-    "GalleryNest nécessite une formule active avant que vous puissiez configurer vos galeries. Choisissez une formule pour débloquer l'application.",
+    "Nest Gallery nécessite une formule active avant que vous puissiez configurer vos galeries. Choisissez une formule pour débloquer l'application.",
   "billing.gateAction": "Voir les formules",
   "billing.gateBadge": "Commencer",
   "billing.gatePopular": "Le plus choisi",
@@ -2134,7 +2134,7 @@ const fr: Record<TranslationKey, string> = {
   "billing.gateFooter":
     "Annulable à tout moment depuis votre admin Shopify · Facturé en USD · Paiement sécurisé via Shopify",
   "billing.heroTagline":
-    "Choisissez le forfait adapté au nombre de produits nécessitant le carrousel GalleryNest.",
+    "Choisissez le forfait adapté au nombre de produits nécessitant le carrousel Nest Gallery.",
   "billing.choosePlan": "Choisissez un forfait",
   "billing.currentPlanBadge": "Forfait actuel",
   "billing.mostPopular": "Le plus populaire",
@@ -2161,7 +2161,7 @@ const fr: Record<TranslationKey, string> = {
   "billing.toastStarterSelected": "Forfait Starter sélectionné",
   "billing.toastInvalidPlan": "Sélectionnez un forfait valide",
 
-  "mapping.breadcrumb": "NestGallery",
+  "mapping.breadcrumb": "Nest Gallery",
   "mapping.heading": "Association d'images par variante",
   "mapping.intro":
     "Choisissez une variante, puis sélectionnez les images du produit qui doivent apparaître dans la galerie zoom pour cette variante.",
@@ -2292,12 +2292,12 @@ const fr: Record<TranslationKey, string> = {
   "mapping.toastSaved": "Association d'images enregistrée",
   "mapping.toastUpgrade": "Améliorez votre forfait pour associer ce produit.",
 
-  "settings.breadcrumb": "NestGallery",
+  "settings.breadcrumb": "Nest Gallery",
   "settings.pageTitle": "Paramètres",
   "settings.heroTagline":
-    "Options globales qui s'appliquent à tous les produits utilisant le carrousel GalleryNest.",
+    "Options globales qui s'appliquent à tous les produits utilisant le carrousel Nest Gallery.",
   "settings.generalGroup": "Général",
-  "settings.appEnabled": "Activer GalleryNest sur la boutique",
+  "settings.appEnabled": "Activer Nest Gallery sur la boutique",
   "settings.appEnabledHelp":
     "Désactivez cette option pour rétablir la galerie de votre thème sur tous les produits, sans modifier aucun autre paramètre.",
   "settings.statusLive": "Actif",
@@ -2340,7 +2340,7 @@ const fr: Record<TranslationKey, string> = {
     "Durée du changement entre les images. Ignoré lorsque la transition est Aucune. La navigation au survol la raccourcit pour s'adapter à sa vitesse.",
   "settings.replaceThemeGallery": "Remplacer la galerie du thème",
   "settings.replaceThemeGalleryHelp":
-    "Si désactivé, GalleryNest s'affiche à côté de la galerie de votre thème au lieu de la masquer.",
+    "Si désactivé, Nest Gallery s'affiche à côté de la galerie de votre thème au lieu de la masquer.",
   "settings.performanceGroup": "Performance",
   "settings.lazyLoadImages": "Chargement différé des vignettes",
   "settings.lazyLoadImagesHelp":
@@ -2362,10 +2362,10 @@ const fr: Record<TranslationKey, string> = {
   "settings.sliderOptionsMoved":
     "Les options de carrousel et de zoom se trouvent désormais sur la page Produits, où elles peuvent être définies par produit.",
 
-  "help.breadcrumb": "NestGallery",
+  "help.breadcrumb": "Nest Gallery",
   "help.pageTitle": "Aide",
   "help.heroTagline":
-    "Configurez GalleryNest, comprenez son fonctionnement et résolvez les problèmes les plus courants.",
+    "Configurez Nest Gallery, comprenez son fonctionnement et résolvez les problèmes les plus courants.",
   "help.yourSetup": "Votre configuration",
   "help.setupShop": "Boutique",
   "help.setupPlan": "Forfait",
@@ -2373,7 +2373,7 @@ const fr: Record<TranslationKey, string> = {
   "help.quickStart": "Démarrage rapide",
   "help.step1Title": "Ajoutez le bloc d'application à votre thème",
   "help.step1Text":
-    "Dans l'éditeur de thème, ouvrez votre modèle de produit et ajoutez le bloc d'application du carrousel GalleryNest. Le bloc lit vos paramètres et ne s'affiche que sur les produits sélectionnés.",
+    "Dans l'éditeur de thème, ouvrez votre modèle de produit et ajoutez le bloc d'application du carrousel Nest Gallery. Le bloc lit vos paramètres et ne s'affiche que sur les produits sélectionnés.",
   "help.step2Title": "Sélectionnez vos produits",
   "help.step2Text":
     "Dans le tableau de bord, choisissez les produits sur lesquels le carrousel doit apparaître. Les produits non sélectionnés conservent la galerie standard du thème.",
@@ -2384,7 +2384,7 @@ const fr: Record<TranslationKey, string> = {
   "help.step4Text":
     "La position et la taille des vignettes ainsi que les icônes personnalisées se trouvent dans le tableau de bord. Les options globales telles que le zoom, la boucle et la couleur d'accentuation se trouvent sur la page Paramètres.",
   "help.faq": "Questions fréquentes",
-  "help.faq1Q": "GalleryNest va-t-il remplacer la galerie de mon thème ?",
+  "help.faq1Q": "Nest Gallery va-t-il remplacer la galerie de mon thème ?",
   "help.faq1A":
     "Oui. Par défaut, il masque la galerie produit de votre thème et s'affiche à sa place. Désactivez « Remplacer la galerie du thème » dans les Paramètres et les deux galeries seront affichées.",
   "help.faq2Q": "Pourquoi les vignettes sont-elles absentes sur certains produits ?",
@@ -2401,14 +2401,14 @@ const fr: Record<TranslationKey, string> = {
     "Seuls les premiers produits, jusqu'à votre limite, continuent d'afficher le carrousel. Rien n'est supprimé : une montée en gamme rétablit les autres immédiatement.",
   "help.faq6Q": "Que deviennent mes données si je désinstalle l'application ?",
   "help.faq6A":
-    "Toutes les données GalleryNest de votre boutique — produits sélectionnés, association d'images par variante et paramètres — sont supprimées lors de la désinstallation.",
+    "Toutes les données Nest Gallery de votre boutique — produits sélectionnés, association d'images par variante et paramètres — sont supprimées lors de la désinstallation.",
   "help.troubleshooting": "Le carrousel ne s'affiche pas",
   "help.troubleshoot1":
-    "Vérifiez que le bloc d'application du carrousel GalleryNest est bien ajouté au modèle de produit dans l'éditeur de thème.",
+    "Vérifiez que le bloc d'application du carrousel Nest Gallery est bien ajouté au modèle de produit dans l'éditeur de thème.",
   "help.troubleshoot2":
     "Vérifiez que le produit figure dans la liste sélectionnée du tableau de bord.",
   "help.troubleshoot3":
-    "Vérifiez que « Activer GalleryNest sur la boutique » est activé dans les Paramètres.",
+    "Vérifiez que « Activer Nest Gallery sur la boutique » est activé dans les Paramètres.",
   "help.troubleshoot4":
     "Vérifiez que vous êtes sur une page produit : le bloc ne s'affiche que sur le modèle de produit.",
   "help.support": "Toujours bloqué ?",

@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "ac2a9da4b8b50954539cfedd6d045bd6"
-name = "NestGallery"
+name = "Nest Gallery"
 application_url = "https://gallerynest.kaswebtechsolutions.com/"
 embedded = true
 
