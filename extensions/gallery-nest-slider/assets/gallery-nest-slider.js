@@ -285,7 +285,7 @@
       return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.64 4.22 12 10.59l6.36-6.37 1.42 1.42L13.41 12l6.37 6.36-1.42 1.42L12 13.41l-6.36 6.37-1.42-1.42L10.59 12 4.22 5.64l1.42-1.42Z"/></svg>';
     }
 
-    return '<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol xmlns="http://www.w3.org/2000/svg" class="icon" style="width: 1em;height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;" version="1.1" viewBox="0 0 1024 1024" id="svgrepo-545434"><path d="M446.72 532.053333a32 32 0 1 1 45.226667 45.226667l-244.053334 244.053333H426.666667a32 32 0 0 1 0 64H170.666667a32 32 0 0 1-32-32v-256a32 32 0 0 1 64 0v178.773334l244.053333-244.053334zM577.28 491.946667a32 32 0 1 1-45.226667-45.226667l244.053334-244.053333H597.333333a32 32 0 0 1 0-64h256a32 32 0 0 1 32 32v256a32 32 0 0 1-64 0V247.893333l-244.053333 244.053334z"/></symbol></svg><svg aria-hidden="true"><use href="#svgrepo-545434" /></svg>';
+    return '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 2.5a4.5 4.5 0 0 1 3.5 7.32l1.84 1.84a1 1 0 0 1-1.42 1.42L9.1 11.24A4.5 4.5 0 1 1 7 2.5Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm6.75 7.25a1 1 0 0 1 1-1H17a1 1 0 0 1 1 1V14a1 1 0 1 1-2 0v-.84l-2.54 2.55a1 1 0 0 1-1.42-1.42L14.6 11.75h-.85a1 1 0 0 1-1-1Z"/></svg>';
   };
 
   const icon = (name, customSvg) => sanitizeSvg(customSvg) || defaultIcon(name);
@@ -488,7 +488,6 @@
       )?.[1];
 
     if (Array.isArray(mappedIds)) {
-      if (mappedIds.length === 0) return media;
       const selectedIds = new Set(mappedIds.map(normalizeId));
       const mappedMedia = media.filter((item) =>
         mediaKeys(item).some((key) => selectedIds.has(key)),
@@ -1364,19 +1363,12 @@
       }, HOVER_INTENT_DELAY);
     };
 
-    const getSelectedVariantId = wireVariantChanges(
-      root.dataset.selectedVariantId,
-      (variantId) => {
-        if (settings.syncVariantImages) renderForVariant(variantId);
-      },
-    );
-
     const openLightboxFromStage = () => {
       stopHoverNav();
       tracker.track("lightbox_open");
       const lightboxMedia = mediaForVariant(
         allMedia,
-        getSelectedVariantId(),
+        currentVariantId(),
         settings.variantImageMap,
       );
       const lightboxStartIndex = Math.max(
@@ -1525,11 +1517,15 @@
       openLightboxFromStage();
     });
 
+    if (settings.syncVariantImages) {
+      wireVariantChanges(renderForVariant);
+    }
+
     rebuildThumbs();
     rebuildNavigation();
     setActive(0);
     if (settings.syncVariantImages) {
-      renderForVariant(getSelectedVariantId());
+      renderForVariant(currentVariantId());
     }
     booting = false;
     tracker.track("gallery_view");
@@ -1542,19 +1538,8 @@
     refreshThumbNav();
   };
 
-  const wireVariantChanges = (initialVariantId, renderForVariant) => {
-    let observedVariantId = normalizeId(currentVariantId());
-    let selectedVariantId = observedVariantId || normalizeId(initialVariantId);
-
-    const readCurrentVariant = () => {
-      const variantId = normalizeId(currentVariantId());
-      if (variantId && variantId !== observedVariantId) selectedVariantId = variantId;
-      observedVariantId = variantId;
-      return selectedVariantId;
-    };
-
-    const updateFromPage = () =>
-      window.requestAnimationFrame(() => renderForVariant(readCurrentVariant()));
+  const wireVariantChanges = (renderForVariant) => {
+    const update = (variantId) => window.requestAnimationFrame(() => renderForVariant(variantId));
 
     document.addEventListener("change", (event) => {
       const target = event.target;
@@ -1563,22 +1548,13 @@
         (target.matches('form[action*="/cart/add"] select, form[action*="/cart/add"] input') ||
           target.closest("variant-selects, variant-radios, product-form"))
       ) {
-        if (target.matches('[name="id"]') && target.value) {
-          observedVariantId = normalizeId(currentVariantId());
-          selectedVariantId = normalizeId(target.value);
-        }
-        updateFromPage();
+        update(currentVariantId());
       }
     });
 
     ["variant:change", "variantChange", "product:variant-change"].forEach((eventName) => {
       document.addEventListener(eventName, (event) => {
-        const variantId = normalizeId(event.detail?.variant?.id || event.detail?.variantId);
-        if (variantId) {
-          observedVariantId = normalizeId(currentVariantId());
-          selectedVariantId = variantId;
-        }
-        updateFromPage();
+        update(event.detail?.variant?.id || event.detail?.variantId || currentVariantId());
       });
     });
 
@@ -1594,9 +1570,8 @@
       window.history[method].galleryNestWrapped = true;
     });
 
-    window.addEventListener("popstate", updateFromPage);
-    window.addEventListener("gallery-nest:url-change", updateFromPage);
-    return readCurrentVariant;
+    window.addEventListener("popstate", () => update(currentVariantId()));
+    window.addEventListener("gallery-nest:url-change", () => update(currentVariantId()));
   };
 
   const init = async (root) => {

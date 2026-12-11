@@ -25,5 +25,3 @@ npm run typecheck
 npm run lint
 npm run build
 ```
-# nest-gallery
-# nest-gallery

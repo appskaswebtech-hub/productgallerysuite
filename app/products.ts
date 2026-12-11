@@ -276,9 +276,7 @@ export const normalizeProduct = (product: SliderProduct): SliderProduct => {
     const fallbackImageIds =
       variant.imageId && imageIds.has(variant.imageId) ? [variant.imageId] : [];
 
-    const explicitlyCleared = Array.isArray(savedMapEntry) && savedMapEntry.length === 0;
-    map[variant.id] =
-      savedImageIds.length || explicitlyCleared ? savedImageIds : fallbackImageIds;
+    map[variant.id] = savedImageIds.length ? savedImageIds : fallbackImageIds;
     return map;
   }, {});
 

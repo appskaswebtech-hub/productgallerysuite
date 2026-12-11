@@ -1406,11 +1406,7 @@ export default function ProductMapping() {
   };
 
   useEffect(() => {
-    setActiveVariantId((current) =>
-      product.variants?.some((variant) => variant.id === current)
-        ? current
-        : product.variants?.[0]?.id ?? "",
-    );
+    setActiveVariantId(product.variants?.[0]?.id ?? "");
     setVariantImageMap(product.variantImageMap ?? {});
     setImageCaptions(product.imageCaptions ?? {});
   }, [product]);
@@ -1706,22 +1702,11 @@ export default function ProductMapping() {
                         }}
                       >
                         {orderedImages.map((image, index) => (
+                          // The wrapper exists so the × can sit over the tile without
+                          // being inside the <label> — see `DeleteMediaButton`.
                           <div
                             key={image.id}
-                            style={{
-                              position: "relative",
-                              border:
-                                dropIndex === index && dragIndex !== index
-                                  ? "2px dashed #5c6ac4"
-                                  : activeMappedImageIds.has(image.id)
-                                    ? "2px solid #202223"
-                                    : "1px solid #d1d5db",
-                              borderRadius: 8,
-                              padding: 8,
-                              display: "grid",
-                              gap: 8,
-                              opacity: dragIndex === index ? 0.5 : 1,
-                            }}
+                            style={{ position: "relative" }}
                             onDragOver={(event) => {
                               // Without preventDefault the browser treats this as a
                               // non-droppable target and never fires onDrop at all.
@@ -1743,6 +1728,22 @@ export default function ProductMapping() {
                                 onDelete={() => requestDeletion(image)}
                               />
                             ) : null}
+                          <label
+                            style={{
+                              border:
+                                dropIndex === index && dragIndex !== index
+                                  ? "2px dashed #5c6ac4"
+                                  : activeMappedImageIds.has(image.id)
+                                    ? "2px solid #202223"
+                                    : "1px solid #d1d5db",
+                              borderRadius: 8,
+                              padding: 8,
+                              cursor: activeVariant ? "pointer" : "default",
+                              display: "grid",
+                              gap: 8,
+                              opacity: dragIndex === index ? 0.5 : 1,
+                            }}
+                          >
                             <DragHandle
                               position={index + 1}
                               total={orderedImages.length}
@@ -1753,32 +1754,21 @@ export default function ProductMapping() {
                               }}
                               onMove={(to) => moveMedia(index, to)}
                             />
-                            <label
-                              style={{
-                                cursor: activeVariant ? "pointer" : "default",
-                                display: "grid",
-                                gap: 8,
+                            <MediaThumb media={image} />
+                            <MediaStatusBadge media={image} />
+                            <s-checkbox
+                              label={t("mapping.show")}
+                              checked={activeMappedImageIds.has(image.id)}
+                              disabled={!activeVariant}
+                              onChange={(event) => {
+                                if (!activeVariant) return;
+                                toggleMappedImage(
+                                  activeVariant.id,
+                                  image.id,
+                                  event.currentTarget.checked,
+                                );
                               }}
-                            >
-                              <MediaThumb media={image} />
-                              <MediaStatusBadge media={image} />
-                              <span>
-                                <input
-                                  type="checkbox"
-                                  checked={activeMappedImageIds.has(image.id)}
-                                  disabled={!activeVariant}
-                                  onChange={(event) => {
-                                    if (!activeVariant) return;
-                                    toggleMappedImage(
-                                      activeVariant.id,
-                                      image.id,
-                                      event.currentTarget.checked,
-                                    );
-                                  }}
-                                />{" "}
-                                {t("mapping.show")}
-                              </span>
-                            </label>
+                            />
                             {/* Unlike the checkbox above, a caption belongs to the image
                                 across every variant, not to the selected one. */}
                             <s-text-field
@@ -1790,6 +1780,7 @@ export default function ProductMapping() {
                                 setCaption(image.id, event.currentTarget.value)
                               }
                             />
+                          </label>
                           </div>
                         ))}
                       </div>
